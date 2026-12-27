@@ -26,7 +26,7 @@
         "db:migrate": "echo \"Error: Drizzle is migrated automatically when the bot runs, you do not need to migrate manually\" && exit 1",
         "migrate-from-json": "tsx --env-file=.env src/db/migrateFromJson.ts"
     },
-    "packageManager": "pnpm@11.20.0",
+    "packageManager": "pnpm@12.9.0",
     "dependencies": {
         "@rollup/plugin-commonjs": "^29.0.3",
         "@rollup/plugin-json": "^6.1.0",
