@@ -5,10 +5,9 @@ import {
     type Guild,
     type GuildMember,
 } from 'discord.js'
-import type { AnnounceChannel } from '../types'
+import type { AnnounceChannel, MaybePromise } from '../types'
 import type { CommandDefinition } from './command'
 import { schedule } from './dates'
-import { MaybePromise } from 'rollup'
 
 /** Get a user in a guild from their nick */
 
